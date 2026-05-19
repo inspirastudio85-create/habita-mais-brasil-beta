@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Habita Mais Brasil | Shopping de Lotes no Brasil</title>
+  <meta name="description" content="Encontre lotes, terrenos e oportunidades imobiliárias em uma plataforma feita para quem quer morar, construir ou investir." />
+  <meta name="theme-color" content="#071A2C" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Habita Mais Brasil | Shopping de Lotes no Brasil" />
+  <meta property="og:description" content="Marketplace nacional de lotes para quem quer morar, construir ou investir." />
+  <meta property="og:locale" content="pt_BR" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="sr-only" href="#search-section">Ir para busca de lotes</a>
+
+  <header id="header" aria-label="Cabeçalho principal">
+    <div class="container header-inner">
+      <a class="header-logo" href="#hero-section" aria-label="Habita Mais Brasil - início">
+        <img src="logo-4.svg" alt="Habita Mais Brasil" data-fallback="header-logo-fallback" />
+        <span id="header-logo-fallback" class="logo-fallback" hidden>Habita <strong>+Brasil</strong></span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#hero-section">Início</a>
+        <a href="#search-section">Buscar lotes</a>
+        <a href="#how-section">Como funciona</a>
+        <a href="#investors-section">Para investidores</a>
+        <a href="#cta-section">Fale conosco</a>
+      </nav>
+
+      <a class="btn btn-primary header-cta magnetic-link" href="#search-section">Encontrar meu lote</a>
+
+      <button class="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Menu mobile">
+      <a href="#hero-section">Início</a>
+      <a href="#search-section">Buscar lotes</a>
+      <a href="#marketplace-section">Marketplace</a>
+      <a href="#how-section">Como funciona</a>
+      <a href="#investors-section">Para investidores</a>
+      <a class="btn btn-primary" href="#search-section">Encontrar meu lote</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero-section" class="hero-simple" aria-label="Abertura Habita Mais Brasil">
+      <div class="hero-bg"></div>
+      <div class="hero-pattern" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <span class="section-label">Marketplace nacional de lotes</span>
+          <h1>O Brasil começando pelo seu espaço.</h1>
+          <p>Encontre lotes, compare oportunidades e fale com um consultor para dar o primeiro passo rumo ao seu terreno, sua casa ou seu próximo investimento.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary magnetic-link" href="#search-section">Buscar oportunidades</a>
+            <a class="btn btn-outline magnetic-link" href="#cta-section">Falar com um consultor</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Destaques da plataforma">
+            <!-- Edite os três destaques abaixo se quiser trocar esses números/textos. -->
+            <div class="hero-stat-item"><strong>+BR</strong><span>alcance nacional</span></div>
+            <div class="hero-stat-item"><strong>360°</strong><span>visão de oportunidade</span></div>
+            <div class="hero-stat-item"><strong>3 passos</strong><span>buscar, comparar e falar</span></div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal reveal-delay-1" aria-label="Prévia de busca de lotes">
+          <div class="hero-brand-mark">
+            <img src="Habita Mais Brasil.svg" alt="Marca Habita Mais Brasil" data-fallback="hero-mark-fallback" />
+            <span id="hero-mark-fallback" hidden>Habita Mais Brasil</span>
+          </div>
+          <div class="hero-card-content">
+            <!-- Bloco editável: altere aqui o texto do cartão de busca inteligente. -->
+            <span class="card-kicker">Busca inteligente</span>
+            <h2>Seu lote ideal pode estar mais perto do que parece.</h2>
+            <p>Uma vitrine para conectar pessoas, loteadoras e oportunidades imobiliárias em um só lugar.</p>
+          </div>
+          <form class="hero-mini-search" id="hero-mini-search" aria-label="Busca inteligente demonstrativa">
+            <input type="text" name="mini-city" value="Fortaleza, CE" aria-label="Cidade da busca inteligente" />
+            <select name="mini-type" aria-label="Tipo de lote da busca inteligente">
+              <option selected>Lotes residenciais</option>
+              <option>Oportunidades populares</option>
+              <option>Investimento em terra</option>
+              <option>Pronto para construir</option>
+            </select>
+            <button type="submit">Explorar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="search-section">
+      <div class="container search-section-inner">
+        <div class="search-header reveal">
+          <span class="section-label">Busca nacional de lotes</span>
+          <h2>O que você deseja conquistar?</h2>
+          <p>Encontre lotes por cidade, estado ou tipo de oportunidade.</p>
+        </div>
+
+        <div class="categories-grid reveal reveal-delay-1" aria-label="Categorias de lotes">
+          <button class="category-card active" type="button" data-category="residenciais">
+            <span class="cat-icon">⌂</span>
+            <span class="cat-label">Lotes residenciais</span>
+          </button>
+
+          <button class="category-card coming-soon" type="button" data-category="condominios" data-coming-soon="true" aria-label="Condomínios planejados em breve">
+            <span class="soon-badge">Em breve</span>
+            <span class="cat-icon">▦</span>
+            <span class="cat-label">Condomínios planejados</span>
+          </button>
+
+          <button class="category-card coming-soon" type="button" data-category="comerciais" data-coming-soon="true" aria-label="Lotes comerciais em breve">
+            <span class="soon-badge">Em breve</span>
+            <span class="cat-icon">▥</span>
+            <span class="cat-label">Lotes comerciais</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="populares">
+            <span class="cat-icon">●</span>
+            <span class="cat-label">Oportunidades populares</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="investimento">
+            <span class="cat-icon">↗</span>
+            <span class="cat-label">Investimento em terra</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="lancamentos">
+            <span class="cat-icon">✦</span>
+            <span class="cat-label">Lançamentos</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="pronto">
+            <span class="cat-icon">✓</span>
+            <span class="cat-label">Pronto para construir</span>
+          </button>
+        </div>
+
+        <div class="search-form-wrap reveal reveal-delay-2">
+          <h3 class="search-form-title">Busque sua próxima oportunidade</h3>
+          <form class="search-form" id="search-form">
+            <div class="form-group">
+              <label for="city">Cidade</label>
+              <input id="city" name="city" type="text" placeholder="Ex: Fortaleza" autocomplete="address-level2" />
+            </div>
+            <div class="form-group">
+              <label for="state">Estado</label>
+              <select id="state" name="state">
+                <option value="">Selecione</option>
+                <option>CE</option><option>RN</option><option>PE</option><option>BA</option><option>SP</option><option>MG</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="lot-type">Tipo de lote</label>
+              <select id="lot-type" name="lot-type">
+                <option value="">Todos disponíveis</option>
+                <option>Residencial</option>
+                <option>Oportunidade popular</option>
+                <option>Investimento em terra</option>
+                <option disabled>Condomínio planejado — em breve</option>
+                <option disabled>Lote comercial — em breve</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Faixa de investimento</label>
+              <select id="budget" name="budget">
+                <option value="">Qualquer faixa</option>
+                <option>Até R$ 50 mil</option>
+                <option>R$ 50 mil a R$ 100 mil</option>
+                <option>R$ 100 mil a R$ 200 mil</option>
+                <option>Acima de R$ 200 mil</option>
+              </select>
+            </div>
+            <button class="btn btn-dark search-form-btn magnetic-link" type="submit">Encontrar oportunidades</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="marketplace-section">
+      <div class="marketplace-bg-pattern"></div>
+      <div class="container marketplace-inner">
+        <div class="marketplace-text reveal">
+          <span class="section-label">Marketplace imobiliário</span>
+          <h2>O maior shopping de lotes do Brasil.</h2>
+          <p>O Habita Mais Brasil conecta pessoas, loteadoras e oportunidades em uma única plataforma. Um ambiente feito para buscar, comparar e dar o primeiro passo rumo ao seu terreno, sua casa ou seu próximo investimento.</p>
+          <div class="stats-row">
+            <div class="stat-item"><span class="stat-number">+BR</span><span class="stat-label">alcance nacional</span></div>
+            <div class="stat-item"><span class="stat-number">360°</span><span class="stat-label">visão de oportunidade</span></div>
+          </div>
+        </div>
+        <div class="marketplace-cards reveal reveal-delay-1">
+          <article class="mkt-card">
+            <div class="mkt-card-icon">⌂</div>
+            <div class="mkt-card-text"><h3>Para morar</h3><p>Encontre o espaço ideal para tirar planos do papel.</p></div>
+          </article>
+          <article class="mkt-card">
+            <div class="mkt-card-icon">↗</div>
+            <div class="mkt-card-text"><h3>Para investir</h3><p>Compare regiões, perfil de lote e potencial de valorização.</p></div>
+          </article>
+          <article class="mkt-card">
+            <div class="mkt-card-icon">▧</div>
+            <div class="mkt-card-text"><h3>Para construir</h3><p>Escolha oportunidades com visão de futuro e acompanhamento consultivo.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="opportunities-section">
+      <div class="container">
+        <div class="opp-header reveal">
+          <span class="section-label">Oportunidades em destaque</span>
+          <h2>Lotes selecionados para apresentação.</h2>
+          <p>Dados demonstrativos para validar a experiência inicial. Depois, essa área pode ser alimentada por JSON, planilha, CMS ou API.</p>
+        </div>
+
+        <div class="opp-grid" id="opportunities-grid">
+          <article class="opp-card reveal reveal-delay-1" data-card-category="residenciais lancamentos pronto">
+            <div class="opp-card-img"><div class="opp-card-img-inner img-01"></div><span class="opp-badge badge-lancamento">Lançamento</span></div>
+            <div class="opp-card-body"><h3 class="opp-name">Jardins do Sol</h3><p class="opp-location">Fortaleza, CE</p><div class="opp-details"><span>Residencial</span><span>160m²</span></div><span class="opp-price">A partir de</span><strong class="opp-price-value">R$ 58.900</strong><div class="opp-card-actions"><a class="btn btn-dark magnetic-link" href="#cta-section">Ver detalhes</a><a class="btn btn-ghost magnetic-link" href="#cta-section">Consultor</a></div></div>
+          </article>
+
+          <article class="opp-card reveal reveal-delay-2" data-card-category="investimento populares">
+            <div class="opp-card-img"><div class="opp-card-img-inner img-02"></div><span class="opp-badge badge-investimento">Investimento</span></div>
+            <div class="opp-card-body"><h3 class="opp-name">Reserva Atlântico</h3><p class="opp-location">Aquiraz, CE</p><div class="opp-details"><span>Investimento</span><span>200m²</span></div><span class="opp-price">Condição</span><strong class="opp-price-value">Consulte</strong><div class="opp-card-actions"><a class="btn btn-dark magnetic-link" href="#cta-section">Ver detalhes</a><a class="btn btn-ghost magnetic-link" href="#cta-section">Consultor</a></div></div>
+          </article>
+
+          <article class="opp-card reveal reveal-delay-3" data-card-category="populares residenciais">
+            <div class="opp-card-img"><div class="opp-card-img-inner img-03"></div><span class="opp-badge badge-popular">Popular</span></div>
+            <div class="opp-card-body"><h3 class="opp-name">Terra Nova Brasil</h3><p class="opp-location">Caucaia, CE</p><div class="opp-details"><span>Popular</span><span>125m²</span></div><span class="opp-price">A partir de</span><strong class="opp-price-value">R$ 34.900</strong><div class="opp-card-actions"><a class="btn btn-dark magnetic-link" href="#cta-section">Ver detalhes</a><a class="btn btn-ghost magnetic-link" href="#cta-section">Consultor</a></div></div>
+          </article>
+
+          <article class="opp-card reveal reveal-delay-4" data-card-category="investimento pronto lancamentos">
+            <div class="opp-card-img"><div class="opp-card-img-inner img-04"></div><span class="opp-badge badge-oportunidade">Oportunidade</span></div>
+            <div class="opp-card-body"><h3 class="opp-name">Horizonte Prime</h3><p class="opp-location">Eusébio, CE</p><div class="opp-details"><span>Pronto para construir</span><span>250m²</span></div><span class="opp-price">A partir de</span><strong class="opp-price-value">R$ 120.000</strong><div class="opp-card-actions"><a class="btn btn-dark magnetic-link" href="#cta-section">Ver detalhes</a><a class="btn btn-ghost magnetic-link" href="#cta-section">Consultor</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-section">
+      <div class="container">
+        <div class="how-header reveal">
+          <span class="section-label">Simples para começar</span>
+          <h2>Escolha, compare e avance com segurança.</h2>
+          <p>Uma jornada clara para transformar interesse em oportunidade real.</p>
+        </div>
+        <div class="how-steps">
+          <article class="how-step reveal reveal-delay-1"><div class="step-num">1</div><h3>Escolha a cidade</h3><p>Busque oportunidades por região, estado ou perfil de lote.</p></article>
+          <article class="how-step reveal reveal-delay-2"><div class="step-num">2</div><h3>Compare oportunidades</h3><p>Veja tipos, condições, metragens e potencial de cada opção.</p></article>
+          <article class="how-step reveal reveal-delay-3"><div class="step-num">3</div><h3>Fale com um consultor</h3><p>Receba orientação para entender o melhor caminho.</p></article>
+          <article class="how-step reveal reveal-delay-4"><div class="step-num">4</div><h3>Conquiste seu lote</h3><p>Dê o primeiro passo para morar, construir ou investir.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="emotional-section">
+      <div class="emotional-bg"></div>
+      <div class="container emotional-inner">
+        <div class="emotional-visual reveal">
+          <img src="Habita Mais Brasil.svg" alt="Símbolo Habita Mais Brasil" />
+          <p>Um lote não é só uma área no mapa. É o começo de um plano.</p>
+        </div>
+        <div class="emotional-text reveal reveal-delay-1">
+          <span class="section-label">Patrimônio começa no chão</span>
+          <h2>Sair do aluguel pode começar por um pedaço de terra.</h2>
+          <p>Um lote não é só uma área no mapa. É o primeiro passo para construir planos, segurança e futuro.</p>
+          <a class="btn btn-primary magnetic-link" href="#search-section">Ver oportunidades</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="investors-section">
+      <div class="container">
+        <div class="investors-header reveal">
+          <span class="section-label">Para quem pensa no futuro</span>
+          <h2>Quem investe em terra, constrói futuro.</h2>
+          <p>Terrenos podem representar valorização, segurança patrimonial e novas possibilidades de crescimento.</p>
+        </div>
+        <div class="investors-grid">
+          <article class="investor-card reveal reveal-delay-1"><div class="investor-card-icon">↗</div><h3>Valorização</h3><p>Oportunidades pensadas para quem observa crescimento urbano e novas regiões.</p></article>
+          <article class="investor-card reveal reveal-delay-2"><div class="investor-card-icon">◆</div><h3>Patrimônio</h3><p>Terra como base para construção, reserva de valor e planejamento familiar.</p></article>
+          <article class="investor-card reveal reveal-delay-3"><div class="investor-card-icon">●</div><h3>Oportunidade</h3><p>Uma vitrine para comparar opções, condições e possibilidades em um só lugar.</p></article>
+          <article class="investor-card reveal reveal-delay-4"><div class="investor-card-icon">+</div><h3>Expansão urbana</h3><p>Conexão com regiões em desenvolvimento e projetos com potencial de crescimento.</p></article>
+        </div>
+        <div class="investors-cta reveal"><a class="btn btn-dark magnetic-link" href="#cta-section">Quero conhecer oportunidades</a></div>
+      </div>
+    </section>
+
+    <section id="cta-section">
+      <div class="cta-bg-decoration"></div>
+      <div class="container cta-inner reveal">
+        <span class="cta-eyebrow">Habita Mais Brasil</span>
+        <h2>Seu próximo endereço pode começar com uma conversa.</h2>
+        <p>Fale com um consultor e entenda quais oportunidades fazem sentido para o seu momento.</p>
+        <div class="cta-buttons">
+          <a class="btn-whatsapp magnetic-link" href="https://wa.me/5500000000000" target="_blank" rel="noreferrer">Falar no WhatsApp</a>
+          <a class="btn btn-outline magnetic-link" href="#search-section">Buscar lotes disponíveis</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo-4.svg" alt="Habita Mais Brasil" />
+        <p>Marketplace nacional de lotes e oportunidades imobiliárias.</p>
+      </div>
+      <div class="footer-col"><h4>Plataforma</h4><a href="#search-section">Buscar lotes</a><a href="#opportunities-section">Destaques</a><a href="#how-section">Como funciona</a></div>
+      <div class="footer-col"><h4>Perfis</h4><a href="#marketplace-section">Para morar</a><a href="#investors-section">Para investir</a><a href="#cta-section">Consultoria</a></div>
+      <div class="footer-col"><h4>Contato</h4><a href="#">Instagram</a><a href="#">WhatsApp</a><a href="#cta-section">Fale conosco</a></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Habita Mais Brasil. Todos os direitos reservados.</p>
+      <p>Imagens e dados demonstrativos para apresentação inicial.</p>
+    </div>
+  </footer>
+
+  <div class="search-toast" id="search-toast" role="status" aria-live="polite">Busca demonstrativa. Área de oportunidades exibida abaixo.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
